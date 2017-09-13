@@ -1,4 +1,6 @@
 * [Home](https://github.com/dscrobonia/zap-hud/wiki)
-* [Installing](https://github.com/dscrobonia/zap-hud/wiki/Installing)
+* [Installing the HUD](https://github.com/dscrobonia/zap-hud/wiki/Installing)
 * [Using the HUD](https://github.com/dscrobonia/zap-hud/wiki/Using-the-HUD)
-  * [Parts of the HUD](https://github.com/dscrobonia/zap-hud/wiki/Parts-of-the-HUD)
+* [Extending the HUD](https://github.com/dscrobonia/zap-hud/wiki/Extending-the-HUD)
+* [FAQ](https://github.com/dscrobonia/zap-hud/wiki/FAQ)
+* [Tutorials](https://github.com/dscrobonia/zap-hud/wiki/Tutorials)
