@@ -1,0 +1,6 @@
+To use the HUD:
+1. Start by [running and configuring ZAP](https://github.com/zaproxy/zaproxy).
+2. Press the ![HUD Radar](https://github.com/psiinon/zap-hud/blob/master/src/org/zaproxy/zap/extension/hud/resources/radar.png)HUD add-on button to turn the HUD on.
+3. Start browsing!
+
+After the HUD is turned on, the HUD will appear as an overlay in the browser on the next page load.
