@@ -1,4 +1,4 @@
-A Summary of the main componenets and how they are initialized.
+A Summary of the main components and how they are initialized.
 
 Work in progress - please update to add/remove/correct anything!
 
