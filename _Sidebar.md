@@ -2,6 +2,7 @@
 * [Installing the HUD](Installing)
 * [Using the HUD](Using-the-HUD)
 * [Extending the HUD](For-Developers)
+  * [Creating a Tool](Creating-a-Tool)
 * [FAQ](FAQ)
 * [Tutorials](Tutorials)
 * Internal Details
