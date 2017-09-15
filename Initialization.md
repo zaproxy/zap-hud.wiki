@@ -7,8 +7,7 @@ Work in progress - please update to add/remove/correct anything!
   * Only runs on the top frame
   * Loads inject.js
   * Creates management iframe
-  * Has inline HTML:( Can we remove this??
-    * _The inline js you mean? That was added to load the HUD quicker. It will get parsed before the entire target body and doesn't need to wait for inject.js to load._
+  * Has inline HTML:( [Issue #47](https://github.com/psiinon/zap-hud/issues/47)
 * [inject.js](https://github.com/psiinon/zap-hud/blob/master/src/org/zaproxy/zap/extension/hud/files/hud/inject.js)
   * Runs on the target domain
   * This keeps running in the page
