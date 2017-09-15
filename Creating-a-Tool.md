@@ -79,7 +79,7 @@ function initializeStorage() {
 ...
 ```
 
-### Tool Functions
+### Show Dialog
 After the initializeStorage function typically the body of the tool's functions will follow. While these will be specific to each tool, often a tool will want to display a dialog to the user when the button is pressed. There is a template for this.
 
 * The first part figure out what message to display, and then saves that to the  _config_ object which will be passed to the mainDisplay frame for displaying the dialog.
