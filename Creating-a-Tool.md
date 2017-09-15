@@ -78,3 +78,53 @@ function initializeStorage() {
 }
 ...
 ```
+
+### Tool Functions
+After the initializeStorage function typically the body of the tool's functions will follow. While these will be specific to each tool, often a tool will want to display a dialog to the user when the button is pressed. There is a template for this.
+
+* The first part figure out what message to display, and then saves that to the  _config_ object which will be passed to the mainDisplay frame for displaying the dialog.
+* The next part is the utility function to send a postMessage to a frame, in this case the mainDisplay frame. The postMessage sends an object. This object always starts with an _action_ property to indicate what the mainDisplay should do. In the case of the Scope example we would like the mainDisplay to run the showDialog function. The showDialog function is one of several functions in mainDisplay that show different types of pop ups. They all take a single _config_ object as a parameter. The config object may require different properties for the different functions, but often this will include an array of objects to describe the buttons. The button objects have two properties: _text_ is the text to display on the button and _id_ is the id of the button that will be returned when a button is selected.
+* The final handles the response from the postMessage sent via the messageFrame function. The response will contain information returned from the display, typically this will just be the id of the button selected, which can be accessed from _response.id_.
+
+```
+function showDialog(domain) {
+
+  checkDomainInScope(domain).then(function(isInScope) {
+    var config = {};
+
+    if(!isInScope) {
+      config.text = DIALOG.OUT;
+      config.buttons = [
+        {text:"Add",
+         id:"add"},
+        {text:"Cancel",
+         id:"cancel"}
+      ];
+    }
+    else {
+      config.text = DIALOG.IN;
+      config.buttons = [
+        {text:"Remove",
+         id:"remove"},
+        {text:"Cancel",
+         id:"cancel"}
+      ];
+    }
+
+    messageFrame("mainDisplay", {action:"showDialog", config:config}).then(function(response) {
+
+    // Handle button choice
+    if (response.id === "add") {
+      addToScope(domain);
+    }
+    else if (response.id === "remove") {
+      removeFromScope(domain);
+    }
+
+  });
+
+  }).catch(function(error) {
+    console.log(Error(error));
+  });
+}
+```
