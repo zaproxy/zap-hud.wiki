@@ -1,1 +1,1 @@
-Welcome to the zap-hud wiki!
+Welcome to the ZAP HUD (Heads Up Display)! With the HUD, you can use your favorite ZAP features, **right in the browser**. 
