@@ -3,4 +3,15 @@ Promises should be styled according to this guide by [Dave Atchley](http://www.d
 
 ### Javascript
 
+
 ### jslint
+jslint will run on all pull requests.
+
+### Tools
+All tools require:
+* initializeStorage function that saves tool data to indexeddb
+* listener for _activate_ event that calls initializeStorage
+* listener for _message_ events
+* using the module pattern
+  * exposing the name
+  * add the module to the service worker's _self.tools_ object using the name as the key
