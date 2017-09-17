@@ -2,7 +2,7 @@ Every HUD tool is imported into the service worker when the service worker is re
 Every HUD tool has a similar structure.
 
 ### Module Pattern
-Each HUD tool is wrapped in the [module pattern](http://www.christianheilmann.com/2007/08/22/again-with-the-module-pattern-reveal-something-to-the-world). Because each tool runs within the service worker, the module pattern allows each tool to have private variables and functions, while still allowing them to expose specified variables and functions.
+Each HUD tool is wrapped in the [module pattern](http://www.christianheilmann.com/2007/08/22/again-with-the-module-pattern-reveal-something-to-the-world). Because each tool runs within the service worker, the module pattern allows each tool to have private variables and functions, while still allowing them to expose specified variables and functions. Additionally, the tool module will be added to the service worker's _tools_ object so that each tool can be referenced in other scripts running in the service worker.
 
 ```
 var Scope = (function() {
@@ -22,6 +22,8 @@ var Scope = (function() {
     pubFunc: publicFunction
   };
 })();
+
+self.tools[Scope.NAME] = Scope;
 ```
 
 ### Tool Constants
