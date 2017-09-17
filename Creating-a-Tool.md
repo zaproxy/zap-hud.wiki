@@ -53,7 +53,7 @@ var Scope = (function() {
 ```
 
 ### initializeStorage
-After the constants are defined, every tool has an `initializeStorage` function that stores the state of the tool in indexeddb. This state can be accessed via the getTool function and saved via the saveTool function in utils.js. All tools have similar state variables.
+After the constants are defined, every tool has an `initializeStorage` function that stores the state of the tool in indexeddb. This state can be accessed via the getTool function and saved via the `saveTool` function in utils.js. All tools have similar state variables.
 
 * **name**: the NAME of the tool
 * **label**: the LABEL of the tool
@@ -62,7 +62,7 @@ After the constants are defined, every tool has an `initializeStorage` function 
 * **isSelected**: a boolean whether the tool has been selected and added to a panel
 * **panel**: a string indicating which panel the tool has been selected to
 
-In the Scope example below, there is an additional property **urls** which is specific to the Scope tool. Tools will often have state information it needs to track which would be added here.
+In the Scope example below, there is an additional property `urls` which is specific to the Scope tool. Tools will often have state information it needs to track which would be added here.
 
 ```
 ... 
@@ -82,7 +82,7 @@ function initializeStorage() {
 ```
 
 ### Show Dialog
-After the initializeStorage function typically the body of the tool's functions will follow. While these will be specific to each tool, often a tool will want to display a dialog to the user when the button is pressed. There is a template for this.
+After the `initializeStorage` function typically the body of the tool's functions will follow. While these will be specific to each tool, often a tool will want to display a dialog to the user when the button is pressed. There is a template for this.
 
 * The first part figure out what message to display, and then saves that to the  `config` object which will be passed to the mainDisplay frame for displaying the dialog.
 * The next part is the utility function to send a postMessage to a frame, in this case the mainDisplay frame. The postMessage sends an object. This object always starts with an `action` property to indicate what the mainDisplay should do. In the case of the Scope example we would like the mainDisplay to run the showDialog function. The showDialog function is one of several functions in mainDisplay that show different types of pop ups. They all take a single `config` object as a parameter. The config object may require different properties for the different functions, but often this will include an array of objects to describe the buttons. The button objects have two properties: `text` is the text to display on the button and `id` is the id of the button that will be returned when a button is selected.
@@ -135,3 +135,8 @@ function showDialog(domain) {
 Tools are required to have listeners for two different events: `message` and `activate`.
 
 The activate event listener simply needs to call the `initializeStorage` function.
+```
+self.addEventListener("activate", function(event) {
+  initializeStorage();
+});
+```
