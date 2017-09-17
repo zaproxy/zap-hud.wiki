@@ -9,6 +9,8 @@ jslint will run on all pull requests.
 
 ### Tools
 All tools require:
+* a label for the button
+* an icon for the button
 * initializeStorage function that saves tool data to indexeddb
 * listener for _activate_ event that calls initializeStorage
 * listener for _message_ events
