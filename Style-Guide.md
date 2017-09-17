@@ -19,7 +19,7 @@ All tools require:
   * add the module to the service worker's _self.tools_ object using the name as the key
 
 ### postMessages
-When sending postMessages between components they typically follow the same structure:
+When sending postMessages between components they typically follow the same structure. The _action_ property is what the receiving componet will use to determine what function to call, and the field properites are used to pass along any other information needed for that function.
 ```
 var message = {
   action: "nameOfAction",
