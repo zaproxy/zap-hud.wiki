@@ -6,6 +6,6 @@
   * [Style Guide](Style-Guide)
 * [FAQ](FAQ)
 * [Tutorials](Tutorials)
-* Internal Details
+* How it Works
   * [Initialization](Initialization)
 * [Unorganized Notes](Unorganized-Notes)
