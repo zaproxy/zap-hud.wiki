@@ -15,3 +15,12 @@ All tools require:
 * using the module pattern
   * exposing the name
   * add the module to the service worker's _self.tools_ object using the name as the key
+
+### postMessages
+When sending postMessages between components they typically follow the same structure:
+```
+var message = {
+  action: "nameOfAction",
+  field1: "fieldData1",
+  field2: "fieldData2"
+}
