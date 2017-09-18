@@ -140,3 +140,5 @@ self.addEventListener("activate", function(event) {
   initializeStorage();
 });
 ```
+
+... to be continued ...
