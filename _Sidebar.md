@@ -8,4 +8,5 @@
 * [Tutorials](Tutorials)
 * How it Works
   * [Initialization](Initialization)
+  * [Tool: Alerts](Tool-Alerts)
 * [Unorganized Notes](Unorganized-Notes)
