@@ -8,5 +8,6 @@
 * [Tutorials](Tutorials)
 * How it Works
   * [Initialization](Initialization)
+  * [Data Model](Data-Model)
   * [Tool: Alerts](Tool-Alerts)
 * [Unorganized Notes](Unorganized-Notes)
