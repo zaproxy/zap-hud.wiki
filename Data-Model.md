@@ -1,4 +1,4 @@
 All tool data should be stored in memory in the tool's module closure. Because we are using a heartbeat to keep the service worker activated at all time the idea is it won't terminate and the in memory data should be fine. (see the [service worker lifecycle](https://developers.google.com/web/fundamentals/primers/service-workers/) for more context) In addition to keeping the data in memory, we also want to write the data to `indexeddb`, the asynchronous data store built into browsers. Writing the all of the data to `indexeddb` is so that we can persist data between HUD Sessions and to load data into the various HUD iframes (panels and bottom drawer) when the target page is reloaded.
 
 Below is a rough diagram of the data model.
-![](https://photos.app.goo.gl/34JPZiZN9GkGJtxn8)
+![](https://lh3.googleusercontent.com/ejbK5CnJ0nBvWONvskKamoadjFhyz-vlCSOjM1F4x0d6J3AGFRp8y0fxdLHibsR_HgfSbeNNrlc13Z0ktr5WhCK-iJ2gV_Hq0soL6nKRfpv4ImAD2Q5H2Vyx0AI1IG0u4Na1fwikfg=w724-h965-no)
