@@ -10,4 +10,5 @@
   * [Initialization](Initialization)
   * [Data Model](Data-Model)
   * [Tool: Alerts](Tool-Alerts)
+  * [Tool: Bottom-Drawer](Tool-Bottom-Drawer)
 * [Unorganized Notes](Unorganized-Notes)
