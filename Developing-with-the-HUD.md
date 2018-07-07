@@ -36,3 +36,7 @@ The HUD uses `xo` as its linter.
 Run the linter with:
 
 `npm run lint` or `ant lint-hud`
+
+If you want to lint just the staged changes use:
+
+`npm run lint-staged` or `ant lint-staged-hud`
