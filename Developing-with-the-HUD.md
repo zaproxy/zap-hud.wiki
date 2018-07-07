@@ -3,6 +3,9 @@
 
 **Installing**
 
+Install `npm` [from the Node.js site.](https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site)
+
+After installing run `npm install` in the `zap-hud` directory to install the HUD dependences.
 
 **Building**
 
