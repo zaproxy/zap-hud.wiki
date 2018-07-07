@@ -24,7 +24,8 @@ Run ant with from the `build` directory with:
 The HUD uses `ava` as its testing framework.
 
 Run all tests with:
-`npm run test`
+
+`npm run test` or `ant test-hud`
 
 Tests are found in the `test` directory.
 
@@ -33,4 +34,5 @@ Tests are found in the `test` directory.
 The HUD uses `xo` as its linter.
 
 Run the linter with:
-`npm run lint`
+
+`npm run lint` or `ant lint-hud`
