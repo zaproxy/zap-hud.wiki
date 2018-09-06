@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Deploying the HUD](Deploying-the-HUD)
 * [Installing the HUD](Installing)
 * [Using the HUD](Using-the-HUD)
 * [Extending the HUD](For-Developers)
