@@ -15,7 +15,9 @@ When things go wrong, try starting ZAP from console and checking for any error m
 
 `WARN org.zaproxy.zap.extension.api.API  - Request to API URL https://cdns.us1.gigya.com/zapCallBackUrl/-8111380956573237837?zapfile=inject.js from 192.168.1.1 not permitted`
 
-Make sure your API options are set to allow requests from the correct IP addresses. In ZAP, open the "Tools" menu > Options > API, and modify the "Addresses permitted to use the API" appropriately
+~~Make sure your API options are set to allow requests from the correct IP addresses. In ZAP, open the "Tools" menu > Options > API, and modify the "Addresses permitted to use the API" appropriately~~
+
+**Dont do the above!** It breaks the HUD security model. If you hit this issue then please raise an issue giving full details of how the problem can be reproduced.
 
 - Console shows error messages similar to the following:
 
