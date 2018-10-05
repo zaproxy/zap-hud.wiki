@@ -2,7 +2,7 @@ The HUD is completely internationalised, and PRs that introduce hardcoded displa
 
 For i18n we use https://github.com/kazupon/vue-i18n
 
-There should be plenty of examples in both HTML ans JS code, such as:
+There should be plenty of examples in both HTML and JS code, such as:
 
 * `<tab :name="$t('message.history_tool')">`
 * `<th style="width: 125px"> {{ $t('message.history_http_message_field_time') }} </th>`
