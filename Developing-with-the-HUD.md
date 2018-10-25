@@ -14,10 +14,10 @@ The HUD uses `webpack` as its *static module bundler* to transpile Vue & javascr
 Run webpack with:
 `npm run build`
 
-The HUD uses `ant` as its Java build tool.
+The HUD uses Gradle as its Java build tool.
 
-Run ant with from the `build` directory with:
-`ant deploy-hud`
+Run the following command from the root directory:
+`gradle deployZapAddOn`
 
 **Testing**
 
@@ -25,9 +25,9 @@ The HUD uses `ava` as its testing framework.
 
 Run all tests with:
 
-`npm run test` or `ant test-hud`
+`npm run test` or `gradle npmTestHud`
 
-Tests are found in the `test` directory.
+Tests are found in the `src/test/js` directory.
 
 **Linting**
 
@@ -35,8 +35,8 @@ The HUD uses `xo` as its linter.
 
 Run the linter with:
 
-`npm run lint` or `ant lint-hud`
+`npm run lint` or `gradle npmLintAllHud`
 
 If you want to lint just the staged changes use:
 
-`npm run lint-staged` or `ant lint-staged-hud`
+`npm run lint-staged` or `gradle npmLintStagedHud`

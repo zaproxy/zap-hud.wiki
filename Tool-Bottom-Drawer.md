@@ -34,4 +34,4 @@ _Needs [the bundled tracker](https://github.com/mozilla-services/zap-modern/tree
 For the DOMEvents and Storage tabs, ["the tracker"](https://github.com/mozilla-services/zap-modern/tree/master/tracker) is required.
 
 The presence of `<<ZAP_SHARED_SECRET>>` is checked by the HUD to ensure that the received message is trustworthy.
-This `<<ZAP_SHARED_SECRET>>` is replaced by the actual shared secret during the injection of the script into the webpage (see [HudAPI.java](https://github.com/psiinon/zap-hud/blob/master/src/org/zaproxy/zap/extension/hud/HudAPI.java#L245-L248)).
+This `<<ZAP_SHARED_SECRET>>` is replaced by the actual shared secret during the injection of the script into the webpage (see [HudAPI.java](https://github.com/psiinon/zap-hud/blob/master/src/main/java/org/zaproxy/zap/extension/hud/HudAPI.java#L245-L248)).
