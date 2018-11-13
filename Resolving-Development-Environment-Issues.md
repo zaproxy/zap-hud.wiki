@@ -24,4 +24,4 @@ The build route we're using is pretty new and we haven't yet ironed out all of t
    * The HUD should now be present and at the right version
    * If there are any problems look for errors or warnings in the `~/.ZAP_D/zap.log` files
 
-Note that the HUD parameters are persisted in `~/.ZAP_D/plugin/congif.xml`. This is a text file - you can search for 'hud' and delete all of the HUD XML elements as long as you don't break the XML. You should only edit this while ZAP is stopped.
+Note that the HUD parameters are persisted in `~/.ZAP_D/plugin/config.xml`. This is a text file - you can search for 'hud' and delete all of the HUD XML elements as long as you don't break the XML. You should only edit this while ZAP is stopped.
