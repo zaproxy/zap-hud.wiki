@@ -11,10 +11,10 @@ Yes, it will be possible for sites to deliberately break the HUD. However as ZAP
 The HUD is designed to be as secure as possible. Once released the HUD will be part of the ZAP bounty program so Remote Code Execution vulnerabilities will be eligible for a bounty.
 
 ### What if the target application has strong CSP rules preventing 3rd party javascript?
-The injected javascript file’s domain is the same as the target application . To the browser it looks like it’s is served from the same domain as the rest of the application. When the browser sends the request, ZAP intercepts it, recognizes the unique key appended to the filename that was added when ZAP originally injected it, and serves the response itself. Both the browser and application server are none the wiser.
+The injected javascript file’s domain is the same as the target application . To the browser it looks like it is served from the same domain as the rest of the application. When the browser sends the request, ZAP intercepts it, recognizes the unique key appended to the filename that was added when ZAP originally injected it, and serves the response itself. Both the browser and application server are none the wiser.
 
 ### What if there are CSP rules against running javascript at all?
-ZAP uses its position as a proxy to strip out or modify any headers that would prevent the HUD from running. ZAP also strips out headers such as the referrer-policy and cache-control headers as well as  several CSP directives.
+ZAP uses its position as a proxy to strip out or modify any headers that would prevent the HUD from running. ZAP also strips out headers such as the referrer-policy and cache-control headers as well as several CSP directives.
  
 ### What if the injected HUD javascript or iframes interfere with target application?
 The injected javascript is surrounded by a javascript closure that encapsulates it in its own scope to prevent naming conflicts and the injected contents from being accessed by any other script. The only change the target application will notice is that there is an extra javascript variable and a few iframes in the DOM. Presenting the UI via overlaid iframes also helps to not skew the target application. The HUD even serves the iframe contents on a separate domain so that single origin policy can further isolate the code. Keeping a low application footprint is a key design aspect of the HUD, so that we avoid breaking the target application and skewing our own scan results. 
