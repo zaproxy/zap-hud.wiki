@@ -1,7 +1,32 @@
 **Dependences**
 
+ZAP requires Java 8 or higher.
 
 **Installing**
+
+Clone the repo using:
+
+`git clone https://github.com/psiinon/zap-hud.git`
+
+**Run ZAP with the HUD**
+
+This is the easiest way to manually test the HUD if you have made any changes.
+
+Cd into the `zap-hud` directory and run ZAP on Linux or MacOS with the HUD using:
+
+`./gradlew runZap`
+
+Windows is not currently supported but will be soon.
+
+**Run the unit tests**
+
+`./gradlew test`
+
+**Run the selenium regression tests**
+
+`./gradlew zapRunTests`
+
+## Out of date instructions?
 
 Install `npm` [from the Node.js site.](https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site)
 
