@@ -1,4 +1,4 @@
-Prior to release the only way to install the HUD (other than building it) is to download and install the [Work In Progress](https://github.com/psiinon/zap-hud/releases/tag/wip) release. Full instructions are on that page.
+Prior to release the only way to install the HUD (other than building it) is to download and install the [Work In Progress](https://github.com/zaproxy/zap-hud/releases/tag/wip) release. Full instructions are on that page.
 
 On release the HUD will be included with the ZAP [weekly release](https://github.com/zaproxy/zaproxy/wiki/Downloads#zap-weekly) and so will not need installing.
 

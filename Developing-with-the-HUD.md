@@ -6,7 +6,7 @@ ZAP requires Java 8 or higher.
 
 Clone the repo using:
 
-`git clone https://github.com/psiinon/zap-hud.git`
+`git clone https://github.com/zaproxy/zap-hud.git`
 
 **Run ZAP with the HUD**
 
@@ -42,7 +42,7 @@ Run webpack with:
 The HUD uses Gradle as its Java build tool.
 
 Run the following command from the root directory:
-`gradle deployZapAddOn`
+`gradle deploy`
 
 **Testing**
 
