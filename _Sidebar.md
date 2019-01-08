@@ -14,4 +14,3 @@
   * [Tool: Alerts](Tool-Alerts)
   * [Tool: Bottom-Drawer](Tool-Bottom-Drawer)
   * [Feature: Replay-In-Browser](Feature-Replay-In-Browser)
-* [Unorganized Notes](Unorganized-Notes)
