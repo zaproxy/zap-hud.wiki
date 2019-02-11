@@ -5,7 +5,7 @@ The procedure for releasing a new version of the HUD is:
    * Change `## [Unreleased]` to `## [<release>] <date>` (as per previous releases)
    * Change the `[Unreleased]:` ... line near the end to `[<release>]:` ... `..<release>`
 1. `git commit -a -m "Release version <version>"`
-1. Get the release PR approved and merged
+1. Get the release PR approved and merged into master
 1. `git checkout master`
 1. `git merge --no-ff release-<release>`
 1. `git tag -a <release>`
