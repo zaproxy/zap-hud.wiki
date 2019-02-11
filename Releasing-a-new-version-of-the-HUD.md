@@ -6,7 +6,7 @@ The procedure for releasing a new version of the HUD is:
    * Change the `[Unreleased]:` ... line near the end to `[<release>]:` ... `..<release>`
 1. `git commit -a -m "Release version <version>"`
 1. Get the release PR approved and merged into master
-1. Generate the HUD ZAP Add-on and upload it as a new release + tag https://github.com/zaproxy/zap-hud/releases 
+1. Generate the HUD ZAP Add-on and upload it as a new release + tag on the master branch https://github.com/zaproxy/zap-hud/releases 
 1. `git checkout develop`
 1. `git merge --no-ff release-<version>`
 1. Update [CHANGELOG.md](https://github.com/zaproxy/zap-hud/blob/develop/CHANGELOG.md) to add the [Unreleased] sections as before
