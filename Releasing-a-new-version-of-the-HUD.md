@@ -3,7 +3,7 @@ The procedure for releasing a new version of the HUD is:
 1. `git checkout -b release-<release> develop`
 1. Update [CHANGELOG.md](https://github.com/zaproxy/zap-hud/blob/develop/CHANGELOG.md) to
    * Change `## [Unreleased]` to `## [<release>] <date>` (as per previous releases)
-   * Change the `[Unreleased]:` ... line near the end to `[<release>]:` ... `..HEAD`
+   * Change the `[Unreleased]:` ... line near the end to `[<release>]:` ... `..<release>`
 1. `git commit -a -m "Release version <version>"`
 1. Get the release PR approved and merged
 1. `git checkout master`
