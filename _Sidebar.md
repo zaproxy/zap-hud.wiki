@@ -6,6 +6,7 @@
   * [Developing with the HUD](Developing-with-the-HUD)
   * [Creating a Tool](Creating-a-Tool)
   * [Style Guide](Style-Guide)
+* [Security](Security)
 * [FAQ](FAQ)
 * [Tutorials](Tutorials)
 * How it Works
