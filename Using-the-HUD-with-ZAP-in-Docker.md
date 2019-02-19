@@ -23,3 +23,7 @@ When you open new URLs in this browser you should see the HUD enabled.
 Note that you will need to be able to access the URLs that you want to test from the Docker image. Localhost in your browser is not the same as localhost in the Docker image.
 
 Its also worth noting that ZAP will create a new root CA cert every time you create a new Docker image, so you will need to import the cert into your browser again.
+
+Links for further information:
+* [How can I connect to ZAP remotely?](https://github.com/zaproxy/zaproxy/wiki/FAQremote)
+* [Why is an API key required by default?](https://github.com/zaproxy/zaproxy/wiki/FAQapikey)
