@@ -13,6 +13,6 @@ Messages sent from the target domain to the ZAP domain:
 * Are not trusted and strictly parsed
 * Can be completely disabled if the HUD is to be used with untrusted sites
 
-Note that if you are using ZAP with potentially malicious web sites then you should not allow ZAP to be accessed by arbitrary IP addresses or disable any of the ZAP API security features.
+Note that if you are using ZAP with potentially malicious web sites then you should not allow ZAP to be accessed by arbitrary IP addresses or disable any of the ZAP API security features. The default settings are safe but can be changed via the [API Options screen](https://github.com/zaproxy/zap-core-help/wiki/HelpUiDialogsOptionsApi).
 
 For even more security you might want to run ZAP in a container like Docker.
