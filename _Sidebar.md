@@ -2,6 +2,7 @@
 * [Deploying the HUD](Deploying-the-HUD)
 * [Installing the HUD](Installing)
 * [Using the HUD](Using-the-HUD)
+* [Using the HUD with ZAP in Docker](https://github.com/zaproxy/zap-hud/wiki/Using-the-HUD-with-ZAP-in-Docker)
 * [Extending the HUD](For-Developers)
   * [Developing with the HUD](Developing-with-the-HUD)
   * [Creating a Tool](Creating-a-Tool)
