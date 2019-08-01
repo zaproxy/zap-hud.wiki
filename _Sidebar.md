@@ -1,6 +1,5 @@
 * [Home](Home)
-* [Deploying the HUD](Deploying-the-HUD)
-* [Installing the HUD](Installing)
+* [Getting Started](Getting-Started)
 * [Using the HUD](Using-the-HUD)
 * [Using the HUD with ZAP in Docker](https://github.com/zaproxy/zap-hud/wiki/Using-the-HUD-with-ZAP-in-Docker)
 * [Extending the HUD](For-Developers)
