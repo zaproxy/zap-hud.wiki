@@ -5,6 +5,7 @@
 * [Extending the HUD](For-Developers)
   * [Developing with the HUD](Developing-with-the-HUD)
   * [Creating a Tool](Creating-a-Tool)
+  * [Adding a Tutorial Page](Adding-a-Tutorial-Page)
   * [Style Guide](Style-Guide)
 * [Security](Security)
 * [FAQ](FAQ)
@@ -12,7 +13,6 @@
 * How it Works
   * [Initialization](Initialization)
   * [Data Model](Data-Model)
-  * [Adding a Tutorial Page](Adding-a-Tutorial-Page)
   * [Tool: Alerts](Tool-Alerts)
   * [Tool: Bottom-Drawer](Tool-Bottom-Drawer)
   * [Feature: Replay-In-Browser](Feature-Replay-In-Browser)
