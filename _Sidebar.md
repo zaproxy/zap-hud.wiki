@@ -12,6 +12,7 @@
 * How it Works
   * [Initialization](Initialization)
   * [Data Model](Data-Model)
+  * [Adding a Tutorial Page](Adding-a-Tutorial-Page)
   * [Tool: Alerts](Tool-Alerts)
   * [Tool: Bottom-Drawer](Tool-Bottom-Drawer)
   * [Feature: Replay-In-Browser](Feature-Replay-In-Browser)
