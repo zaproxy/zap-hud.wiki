@@ -1,6 +1,7 @@
-**Dependences**
+**Dependencies**
 
-ZAP requires Java 8 or higher.
+ZAP requires Java 8 or higher. While ZAP (and the HUD) can be run with newer Java versions
+for development it's recommended to use Java 8 or 11, newer versions might not work.
 
 **Installing**
 
