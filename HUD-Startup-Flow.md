@@ -15,7 +15,7 @@
                 htmlEd.injectAtStartOfBody(hudScript);
                 htmlEd.rewriteHttpMessage();
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/java/org/zaproxy/zap/extension/hud/ExtensionHUD.java#L401`
+https://github.com/zaproxy/zap-hud/blob/main/src/main/java/org/zaproxy/zap/extension/hud/ExtensionHUD.java#L401`
 
 **In Browser**
 * Browser parses the html response
@@ -49,7 +49,7 @@ if (window.top == window.self) {
 			'<iframe id="growler-alerts" src="' + ZAP_HUD_FILES + '?name=growlerAlerts.html&amp;frameId=growlerAlerts&amp;tabId=' + tabId + '" style="position: fixed; right: 0px; bottom: 0px; width: 500px; height: 0px;border: 0px none; z-index: 2147483647;"></iframe>';
 		document.body.appendChild(template.content);
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/target/inject.js#L362
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/target/inject.js#L362
 
 **In management.js**
 * When the management.html iframe is added to the DOM if loads management.js
@@ -96,7 +96,7 @@ importScripts(ZAP_HUD_FILES + "?name=i18n.js");
 importScripts(ZAP_HUD_FILES + "?name=utils.js");
 importScripts(ZAP_HUD_FILES + "?name=tools/utils/alertUtils.js");
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/serviceworker.js#L7
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/serviceworker.js#L7
 * import tool scripts
 ```
 // Load Tool Scripts
@@ -116,7 +116,7 @@ localforage.setItem("tools", [])
 	})
 	.catch(utils.errorHandler);
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/serviceworker.js#L46
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/serviceworker.js#L46
 * add event listeners
 * configured and start the web socket
 ```
@@ -127,7 +127,7 @@ https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/servic
 	webSocket = new WebSocket(ZAP_HUD_WS);
 }
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/serviceworker.js#L173
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/serviceworker.js#L173
 * browser finishes parsing/executing serviceworker.js file
 
 **In Browser**
@@ -152,7 +152,7 @@ const onInstall = event => {
 	);
 };
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/serviceworker.js#L63
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/serviceworker.js#L63
 
 **In Browser**
 * now that the install event has been handled, it sends the 'activate' event to the serviceworker
@@ -180,7 +180,7 @@ const onActivate = event => {
 	);
 };
 ```
-https://github.com/zaproxy/zap-hud/blob/develop/src/main/zapHomeFiles/hud/serviceworker.js#L77
+https://github.com/zaproxy/zap-hud/blob/main/src/main/zapHomeFiles/hud/serviceworker.js#L77
 
 **In browser**
 * now that the activate event hadn been handled, it sets resolves the navigator.serviceworker.controller.ready promise

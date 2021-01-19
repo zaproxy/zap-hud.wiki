@@ -8,7 +8,7 @@ cd zap-hud
 ```
 
 2. Download ZAP
-Download ZAP from https://github.com/zaproxy/zaproxy/wiki/Downloads .
+Download ZAP from https://www.zaproxy.org/download/
 
 
 After starting ZAP press "Manually Explore", make sure the "Enable HUD" checkbox is checked, and press "Start Browsing" to launch a browser with the HUD enabled. 

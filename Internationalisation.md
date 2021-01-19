@@ -9,7 +9,7 @@ There should be plenty of examples in both HTML and JS code, such as:
 * `var LABEL = I18n.t("scope_tool");`
 
 The i18n'ed messages are loaded from the `hud/i18n.js` file, which is automatically generated when building the add-on using
-the [UIMessages.properties files](https://github.com/zaproxy/zap-hud/blob/master/src/other/resources/UIMessages).
+the [UIMessages.properties files](https://github.com/zaproxy/zap-hud/blob/main/src/other/resources/UIMessages).
 The file is generated with the task `generateI18nJsFile` into `build/genHudFiles/i18nJs/hud/i18n.js`.
 
 This is so that we can use our standard ZAP i18n process for i18n'ing the strings using https://crowdin.com/project/owasp-zap
